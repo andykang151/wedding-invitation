@@ -1,0 +1,1073 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Andy &amp; Lettie ・ 我們結婚了 ・ 2026.06.28</title>
+  <meta name="description" content="Andy Kang 與 Lettie Tan 誠摯邀請您 共同見證我們的婚禮 ・ 2026 年 6 月 28 日 ・ Lotuswood Organic Wellness Farm" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Andy &amp; Lettie 結婚了" />
+  <meta property="og:description" content="2026 年 6 月 28 日（日）・ Lotuswood Organic Wellness Farm ・ 誠摯邀請您共襄盛舉" />
+  <meta property="og:type" content="website" />
+
+  <!-- 字型：典雅襯線體 + 手寫感 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============== 設計系統 ============== */
+    :root{
+      --bg:        #fdf7ef;     /* 米白底 */
+      --bg-2:      #f7ebdd;     /* 暖卡片 */
+      --ink:       #3a322c;     /* 深褐主色文字 */
+      --ink-2:     #6c5e54;     /* 次要文字 */
+      --line:      #d8c6b4;     /* 分隔線 */
+      --pink:      #e9b6ad;     /* 粉 */
+      --pink-2:    #d4877a;     /* 深粉 */
+      --rose:      #c97a73;     /* 玫瑰 */
+      --peach:     #f0c89f;     /* 桃 */
+      --gold:      #b89360;     /* 古典金 */
+      --sage:      #a9b89a;     /* 苔綠 */
+      --sky:       #b9c9d9;     /* 雲藍 */
+      --cream:     #fff8ef;
+      --shadow:    0 24px 60px -28px rgba(74,52,38,.35), 0 8px 22px -14px rgba(74,52,38,.18);
+
+      --font-serif: "Noto Serif TC", "Cormorant Garamond", "Songti TC", serif;
+      --font-sans:  "Noto Sans TC", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", sans-serif;
+      --font-hand:  "Caveat", "Noto Serif TC", cursive;
+    }
+
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      background:var(--bg);
+      color:var(--ink);
+      font-family:var(--font-sans);
+      font-size:16px;
+      line-height:1.7;
+      letter-spacing:.02em;
+      -webkit-font-smoothing:antialiased;
+      overflow-x:hidden;
+    }
+    img{max-width:100%;display:block}
+    a{color:inherit}
+    button{font-family:inherit;cursor:pointer}
+
+    /* ============== 紙張底紋（噪點 + 漸層光暈） ============== */
+    body::before{
+      content:"";
+      position:fixed; inset:0;
+      pointer-events:none; z-index:0;
+      background:
+        radial-gradient(60% 50% at 12% 8%, rgba(233,182,173,.35), transparent 60%),
+        radial-gradient(50% 40% at 88% 14%, rgba(185,201,217,.35), transparent 60%),
+        radial-gradient(70% 50% at 92% 96%, rgba(240,200,159,.32), transparent 65%),
+        radial-gradient(60% 50% at 6% 92%, rgba(169,184,154,.30), transparent 60%);
+      mix-blend-mode:multiply;
+    }
+    body::after{
+      content:"";
+      position:fixed; inset:0; pointer-events:none; z-index:1;
+      background-image:
+        radial-gradient(rgba(74,52,38,.05) 1px, transparent 1px);
+      background-size: 3px 3px;
+      opacity:.45;
+      mix-blend-mode:multiply;
+    }
+
+    /* ============== 主框架 ============== */
+    .stage{position:relative; z-index:2; max-width:980px; margin:0 auto; padding:0 24px}
+
+    /* ============== 飄落花瓣 ============== */
+    .petals{position:fixed; inset:0; pointer-events:none; z-index:1; overflow:hidden}
+    .petal{
+      position:absolute; top:-40px;
+      width:18px; height:18px;
+      opacity:.7;
+      animation: fall linear infinite;
+      filter: drop-shadow(0 2px 2px rgba(74,52,38,.06));
+    }
+    @keyframes fall{
+      0%   { transform: translate3d(0,-10vh,0) rotate(0deg); }
+      100% { transform: translate3d(40px,110vh,0) rotate(720deg); }
+    }
+    @media (prefers-reduced-motion: reduce){
+      .petal{animation:none; display:none}
+    }
+
+    /* ============== 信封封面（Hero） ============== */
+    .hero{
+      position:relative;
+      padding:72px 0 56px;
+      text-align:center;
+    }
+    .pre-eyebrow{
+      display:inline-flex; align-items:center; gap:14px;
+      font-family:var(--font-serif);
+      font-weight:400; letter-spacing:.6em;
+      font-size:13px; color:var(--ink-2);
+      text-transform:uppercase;
+    }
+    .pre-eyebrow::before, .pre-eyebrow::after{
+      content:""; width:46px; height:1px; background:var(--line);
+    }
+    .hero h1{
+      font-family:var(--font-serif);
+      font-weight:300;
+      margin:.5em 0 .15em;
+      font-size: clamp(40px, 7vw, 72px);
+      line-height:1.05;
+      letter-spacing:.04em;
+      color:var(--ink);
+    }
+    .hero .amp{
+      display:inline-block;
+      font-family:"Cormorant Garamond", serif;
+      font-style:italic;
+      font-weight:300;
+      color:var(--rose);
+      margin:0 .12em;
+      transform:translateY(-4px);
+    }
+    .hero .sub{
+      font-family:var(--font-hand);
+      color:var(--rose);
+      font-size: clamp(22px, 3vw, 28px);
+      margin:.2em 0 1.2em;
+      letter-spacing:.06em;
+    }
+
+    /* 卡通人物 */
+    .portrait-wrap{
+      position:relative;
+      width:min(440px, 78vw);
+      margin: 8px auto 12px;
+    }
+    .portrait{
+      position:relative;
+      border-radius: 50% 50% 48% 52% / 54% 46% 52% 48%;
+      overflow:hidden;
+      box-shadow: var(--shadow);
+      background: var(--cream);
+      aspect-ratio: 1 / 1;
+    }
+    .portrait img{
+      width:100%; height:100%; object-fit:cover; object-position: center 30%;
+      transform: scale(1.08);
+      transition: transform .9s ease;
+    }
+    .portrait:hover img{ transform: scale(1.14) }
+    /* 圍著卡通的小裝飾 */
+    .portrait-wrap::before, .portrait-wrap::after{
+      content:""; position:absolute; width:88px; height:88px;
+      background-repeat:no-repeat; background-size:contain;
+    }
+    .portrait-wrap::before{
+      left:-28px; top:-12px;
+      background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='%23c97a73' stroke-width='1.6' stroke-linecap='round'><path d='M20 60 Q30 30 60 26'/><circle cx='62' cy='28' r='6' fill='%23e9b6ad' stroke='none'/><circle cx='30' cy='44' r='4' fill='%23f0c89f' stroke='none'/><circle cx='44' cy='28' r='3' fill='%23a9b89a' stroke='none'/></g></svg>");
+      transform: rotate(-8deg);
+    }
+    .portrait-wrap::after{
+      right:-30px; bottom:-12px;
+      background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='%23a9b89a' stroke-width='1.6' stroke-linecap='round'><path d='M80 40 Q70 70 40 74'/><circle cx='38' cy='72' r='6' fill='%23b9c9d9' stroke='none'/><circle cx='70' cy='56' r='4' fill='%23e9b6ad' stroke='none'/><circle cx='56' cy='72' r='3' fill='%23f0c89f' stroke='none'/></g></svg>");
+      transform: rotate(14deg);
+    }
+
+    /* 大日期 */
+    .date-band{
+      margin: 36px auto 8px;
+      display:inline-grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr;
+      align-items:center;
+      gap: 14px 22px;
+      font-family:var(--font-serif);
+      color:var(--ink);
+    }
+    .date-band .num{
+      font-size: clamp(28px, 5.2vw, 44px);
+      font-weight:400;
+      letter-spacing:.04em;
+      line-height:1;
+    }
+    .date-band .lab{
+      font-family:var(--font-sans);
+      font-size:11px; letter-spacing:.4em;
+      color:var(--ink-2);
+      margin-top:8px;
+    }
+    .date-band .dot{
+      width:6px; height:6px; border-radius:50%;
+      background:var(--gold);
+      transform:translateY(-6px);
+    }
+    .date-band .stack{display:flex; flex-direction:column; align-items:center}
+
+    .weekday{
+      font-family:var(--font-hand);
+      color:var(--rose);
+      font-size:22px;
+      letter-spacing:.1em;
+      margin-top:10px;
+    }
+
+    /* ============== 區塊通用 ============== */
+    section{ position:relative; padding: 56px 0; }
+    .eyebrow{
+      font-family:var(--font-serif);
+      letter-spacing:.5em;
+      font-size:12px;
+      color:var(--gold);
+      text-transform:uppercase;
+      text-align:center;
+      margin-bottom:8px;
+    }
+    .section-title{
+      font-family:var(--font-serif);
+      font-weight:400;
+      font-size: clamp(26px, 4vw, 36px);
+      text-align:center;
+      margin: 0 0 6px;
+      letter-spacing:.08em;
+    }
+    .section-sub{
+      text-align:center;
+      color:var(--ink-2);
+      margin: 0 auto 28px;
+      max-width:640px;
+      font-family:var(--font-serif);
+      font-size:15px;
+      line-height:1.9;
+    }
+
+    /* 手繪虛線分隔 */
+    .stitch{
+      width:min(280px, 60%);
+      height:14px;
+      margin: 28px auto 8px;
+      background-image: linear-gradient(to right, var(--line) 50%, transparent 50%);
+      background-size: 10px 1px;
+      background-repeat: repeat-x;
+      background-position: center;
+      position:relative;
+    }
+    .stitch::before, .stitch::after{
+      content:""; position:absolute; top:50%;
+      width:6px; height:6px; border-radius:50%;
+      background: var(--rose); transform:translateY(-50%);
+    }
+    .stitch::before{ left:50%; transform:translate(-22px,-50%) }
+    .stitch::after { left:50%; transform:translate(16px,-50%); background:var(--gold)}
+    .stitch .heart{
+      position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+      width:18px; height:18px; color:var(--rose);
+    }
+
+    /* ============== 邀請卡 ============== */
+    .invite-card{
+      max-width:680px; margin: 0 auto;
+      background: linear-gradient(180deg, var(--cream), var(--bg-2));
+      border-radius: 22px;
+      padding: 42px 36px 36px;
+      text-align:center;
+      box-shadow: var(--shadow);
+      position:relative;
+      border: 1px solid rgba(216,198,180,.55);
+    }
+    .invite-card::before{
+      content:""; position:absolute; inset:8px; border-radius:16px;
+      border:1px dashed rgba(184,147,96,.5);
+      pointer-events:none;
+    }
+    .invite-text{
+      font-family:var(--font-serif);
+      font-size: clamp(16px, 2vw, 18px);
+      line-height:2.1;
+      color:var(--ink);
+      letter-spacing:.06em;
+    }
+    .invite-text .names{
+      font-size: clamp(22px, 3vw, 28px);
+      color:var(--rose);
+      letter-spacing:.18em;
+      margin: 6px 0 14px;
+      display:block;
+    }
+    .invite-text .stamp{
+      display:inline-block; margin-top:12px;
+      font-family:var(--font-hand);
+      color:var(--gold); font-size:24px; letter-spacing:.1em;
+    }
+
+    /* ============== 流程時間軸 ============== */
+    .timeline{
+      max-width:680px; margin: 0 auto;
+      display:grid; gap:14px;
+    }
+    .tl-row{
+      display:grid;
+      grid-template-columns: 110px 36px 1fr;
+      align-items:center;
+      gap: 18px;
+      padding: 18px 22px;
+      background: var(--cream);
+      border-radius: 16px;
+      box-shadow: 0 8px 22px -16px rgba(74,52,38,.25);
+      border: 1px solid rgba(216,198,180,.55);
+      position:relative;
+    }
+    .tl-row .time{
+      font-family:var(--font-serif);
+      font-size: 22px;
+      color: var(--rose);
+      letter-spacing:.04em;
+    }
+    .tl-row .icon{
+      width:36px; height:36px; border-radius:50%;
+      background: var(--bg-2);
+      display:grid; place-items:center;
+      color:var(--rose);
+    }
+    .tl-row .meta .label{
+      font-family:var(--font-serif);
+      font-size:18px; letter-spacing:.1em;
+      color:var(--ink);
+    }
+    .tl-row .meta .desc{
+      color:var(--ink-2); font-size:14px; margin-top:2px;
+    }
+
+    /* ============== 場地 ============== */
+    .venue{
+      max-width:760px; margin:0 auto;
+      display:grid; gap:18px;
+      text-align:center;
+      padding: 30px 22px;
+      background: var(--cream);
+      border-radius: 22px;
+      border: 1px solid rgba(216,198,180,.55);
+      box-shadow: var(--shadow);
+    }
+    .venue h3{
+      font-family:var(--font-serif);
+      font-weight:500;
+      letter-spacing:.18em;
+      margin:6px 0 0;
+      font-size: 22px;
+    }
+    .venue address{
+      font-style:normal; color:var(--ink-2); line-height:1.9; font-size:15px;
+    }
+    .venue .actions{
+      display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:8px;
+    }
+    .btn{
+      appearance:none;
+      border:1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+      padding: 10px 18px; border-radius: 999px;
+      font-size:14px; letter-spacing:.08em;
+      text-decoration:none;
+      transition: transform .2s ease, background .2s ease, border-color .2s ease;
+      display:inline-flex; align-items:center; gap:8px;
+    }
+    .btn:hover{ transform: translateY(-1px); border-color:var(--rose); background:var(--cream)}
+    .btn.primary{
+      background: var(--rose); color:#fff; border-color:var(--rose);
+    }
+    .btn.primary:hover{ background: var(--pink-2); border-color:var(--pink-2) }
+
+    /* ============== RSVP ============== */
+    .rsvp{
+      max-width: 720px; margin: 0 auto;
+      background: var(--cream);
+      border: 1px solid rgba(216,198,180,.55);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      padding: 36px 28px;
+    }
+    .rsvp .form-grid{display:grid; gap:16px}
+    .rsvp label{
+      display:block;
+      font-family:var(--font-serif);
+      font-size:14px; letter-spacing:.16em;
+      color:var(--ink-2);
+      margin-bottom:6px;
+    }
+    .rsvp input[type=text],
+    .rsvp input[type=email],
+    .rsvp input[type=number],
+    .rsvp select,
+    .rsvp textarea{
+      width:100%;
+      background: #fff;
+      border:1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font: inherit;
+      color:var(--ink);
+      transition: border-color .2s, box-shadow .2s, background .2s;
+    }
+    .rsvp input:focus, .rsvp select:focus, .rsvp textarea:focus{
+      outline:none;
+      border-color: var(--rose);
+      box-shadow: 0 0 0 4px rgba(201,122,115,.15);
+    }
+    .rsvp textarea{ min-height:96px; resize:vertical }
+
+    .row-2{display:grid; grid-template-columns: 1fr 1fr; gap:16px}
+    @media (max-width: 560px){ .row-2{grid-template-columns:1fr} }
+
+    /* 大選擇按鈕 */
+    .choice{
+      display:grid; grid-template-columns:1fr 1fr; gap:12px;
+    }
+    .choice input{ position:absolute; opacity:0; pointer-events:none }
+    .choice label{
+      cursor:pointer;
+      border:1.5px solid var(--line);
+      border-radius:14px;
+      padding:14px 16px;
+      text-align:center;
+      font-family:var(--font-serif);
+      font-size:15px; letter-spacing:.16em; color:var(--ink);
+      background:#fff;
+      transition: all .2s ease;
+      margin:0;
+      display:flex; align-items:center; justify-content:center; gap:8px;
+    }
+    .choice label .sub{
+      font-family:var(--font-hand); font-size:18px; color:var(--ink-2); letter-spacing:.04em;
+    }
+    .choice input:checked + label{
+      border-color: var(--rose);
+      background: linear-gradient(180deg, #fff, #fdeae5);
+      color: var(--rose);
+      box-shadow: 0 8px 22px -16px rgba(201,122,115,.55);
+    }
+    .choice input:checked + label .sub{ color: var(--rose) }
+
+    .submit-row{
+      display:flex; justify-content:center; margin-top:8px;
+    }
+    .submit-row .btn.primary{
+      padding: 14px 30px; font-size:15px; letter-spacing:.2em;
+    }
+    .submit-row .btn.primary[disabled]{
+      opacity:.6; cursor:not-allowed;
+    }
+
+    .rsvp-note{
+      text-align:center; color:var(--ink-2); font-size:13px;
+      margin-top:14px; line-height:1.8;
+    }
+
+    .rsvp-success, .rsvp-error{
+      display:none;
+      text-align:center;
+      padding: 16px;
+      border-radius: 14px;
+      margin-bottom: 18px;
+      font-family:var(--font-serif); letter-spacing:.06em;
+    }
+    .rsvp-success{ background: #f1f7ed; color:#5e7a4e; border:1px solid #d2e2c4 }
+    .rsvp-error  { background: #fbeceb; color:#a4544c; border:1px solid #efc6c2 }
+    .rsvp.is-success .rsvp-success{ display:block }
+    .rsvp.is-success form{ display:none }
+    .rsvp.is-error .rsvp-error{ display:block }
+
+    /* ============== 照片牆（QR Code） ============== */
+    .photos-card{
+      max-width: 760px; margin: 0 auto;
+      background: var(--cream);
+      border: 1px solid rgba(216,198,180,.55);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      padding: 32px 28px;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      align-items: center;
+      gap: 28px;
+    }
+    .qr-wrap{
+      position: relative;
+      width: 220px; height: 220px;
+      padding: 14px;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 14px 28px -22px rgba(74,52,38,.4);
+      display: grid; place-items: center;
+      justify-self: center;
+    }
+    .qr-wrap svg, .qr-wrap canvas, .qr-wrap img{
+      width: 100% !important;
+      height: 100% !important;
+      display: block;
+    }
+    /* 四角小裝飾（手繪框感） */
+    .qr-wrap::before, .qr-wrap::after{
+      content:""; position:absolute;
+      width: 22px; height: 22px;
+      border: 2px solid var(--rose);
+      border-radius: 4px;
+    }
+    .qr-wrap::before{ top:-6px; left:-6px; border-right:none; border-bottom:none }
+    .qr-wrap::after { bottom:-6px; right:-6px; border-left:none; border-top:none }
+    .qr-wrap > i{ position:absolute; pointer-events:none }
+    .qr-wrap > i.tr{ top:-6px; right:-6px; width:22px; height:22px; border:2px solid var(--gold); border-left:none; border-bottom:none; border-radius:4px }
+    .qr-wrap > i.bl{ bottom:-6px; left:-6px;  width:22px; height:22px; border:2px solid var(--gold); border-right:none; border-top:none; border-radius:4px }
+
+    .photos-meta h3{
+      font-family: var(--font-serif);
+      font-weight: 500;
+      letter-spacing: .14em;
+      margin: 0 0 8px;
+      font-size: 20px;
+      color: var(--ink);
+    }
+    .photos-meta p{
+      margin: 0 0 14px;
+      color: var(--ink-2);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+    .photos-meta .btn{
+      margin-top: 4px;
+    }
+    .qr-tip{
+      font-family: var(--font-hand);
+      color: var(--rose) !important;
+      font-size: 18px !important;
+      letter-spacing: .04em;
+      margin-top: 14px !important;
+    }
+    .qr-fallback{
+      display:none;
+      font-size:13px; color:var(--ink-2);
+      background: #fff5ef;
+      border:1px dashed var(--line);
+      border-radius:10px;
+      padding:10px 12px;
+      margin-top:12px;
+    }
+    .qr-wrap.is-pending .qr-fallback{ display:block }
+
+    @media (max-width: 640px){
+      .photos-card{
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 28px 20px;
+      }
+      .photos-meta p{ font-size: 14px }
+    }
+
+    /* ============== Footer ============== */
+    footer{
+      text-align:center; padding: 48px 0 80px;
+      color: var(--ink-2);
+      font-family:var(--font-serif);
+      letter-spacing:.18em;
+      font-size:14px;
+    }
+    footer .heart{ color: var(--rose); }
+
+    /* ============== 進場動畫 ============== */
+    .reveal{ opacity:0; transform: translateY(14px); transition: opacity .9s ease, transform .9s ease}
+    .reveal.in{ opacity:1; transform:none }
+
+    /* ============== 角落水彩裝飾 ============== */
+    .corner{position:absolute; pointer-events:none; opacity:.85; z-index:0}
+    .corner.tl{ top:-10px; left:-10px; width:200px; transform: rotate(-6deg) }
+    .corner.br{ bottom:-10px; right:-10px; width:220px; transform: rotate(8deg) }
+
+    /* ============== 響應式 ============== */
+    @media (max-width: 640px){
+      .hero{ padding: 48px 0 36px }
+      .invite-card{ padding: 32px 22px }
+      .tl-row{ grid-template-columns: 86px 28px 1fr; padding:14px 16px; gap:12px }
+      .tl-row .time{ font-size:18px }
+      section{ padding: 40px 0 }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 飄落花瓣 -->
+  <div class="petals" aria-hidden="true">
+    <!-- 由 JS 注入花瓣 -->
+  </div>
+
+  <!-- 角落水彩 -->
+  <svg class="corner tl" viewBox="0 0 200 200" aria-hidden="true">
+    <g fill="none" stroke="#c97a73" stroke-width="1.4" stroke-linecap="round">
+      <path d="M10 90 Q40 30 110 18"/>
+      <path d="M30 110 Q70 60 130 50"/>
+    </g>
+    <circle cx="110" cy="18" r="10" fill="#e9b6ad"/>
+    <circle cx="130" cy="50" r="7" fill="#f0c89f"/>
+    <circle cx="60"  cy="42" r="5" fill="#a9b89a"/>
+    <circle cx="36"  cy="74" r="4" fill="#b9c9d9"/>
+    <circle cx="92"  cy="76" r="3" fill="#c97a73"/>
+  </svg>
+  <svg class="corner br" viewBox="0 0 200 200" aria-hidden="true">
+    <g fill="none" stroke="#a9b89a" stroke-width="1.4" stroke-linecap="round">
+      <path d="M190 110 Q160 170 90 182"/>
+      <path d="M170 90 Q130 140 70 150"/>
+    </g>
+    <circle cx="90"  cy="182" r="10" fill="#b9c9d9"/>
+    <circle cx="70"  cy="150" r="7" fill="#e9b6ad"/>
+    <circle cx="140" cy="158" r="5" fill="#f0c89f"/>
+    <circle cx="164" cy="126" r="4" fill="#c97a73"/>
+    <circle cx="108" cy="124" r="3" fill="#a9b89a"/>
+  </svg>
+
+  <main class="stage">
+
+    <!-- ============== 封面 ============== -->
+    <section class="hero" aria-labelledby="couple">
+      <div class="pre-eyebrow">Save&nbsp;the&nbsp;Date</div>
+
+      <h1 id="couple">
+        Andy <span class="amp">&amp;</span> Lettie
+      </h1>
+      <div class="sub">we're getting married ♡</div>
+
+      <div class="portrait-wrap reveal">
+        <div class="portrait">
+          <img src="卡通人物圖片.png" alt="Andy 與 Lettie 的卡通插畫" />
+        </div>
+      </div>
+
+      <!-- 大日期 -->
+      <div class="date-band reveal" role="group" aria-label="婚禮日期">
+        <div class="stack">
+          <div class="num">06</div>
+          <div class="lab">MONTH</div>
+        </div>
+        <div class="dot" aria-hidden="true"></div>
+        <div class="stack">
+          <div class="num">28</div>
+          <div class="lab">DAY</div>
+        </div>
+        <div class="dot" aria-hidden="true"></div>
+        <div class="stack">
+          <div class="num">26</div>
+          <div class="lab">YEAR</div>
+        </div>
+      </div>
+      <div class="weekday">— Sunday・星期日 —</div>
+    </section>
+
+    <!-- ============== 邀請卡 ============== -->
+    <section aria-labelledby="invite-title" class="reveal">
+      <div class="eyebrow">Invitation</div>
+      <h2 id="invite-title" class="section-title">敬邀</h2>
+      <div class="stitch"><svg class="heart" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.7 7.6 3.1 4 6.6 4c2 0 3.5 1.1 4.4 2.6.9-1.5 2.4-2.6 4.4-2.6 3.5 0 5.9 3.6 4.2 7.7C19.5 16.4 12 21 12 21z"/></svg></div>
+
+      <div class="invite-card">
+        <p class="invite-text">
+          時光荏苒　花開有時<br/>
+          我們在最美好的季節許下承諾
+          <span class="names">Andy Kang　偕　Lettie Tan</span>
+          謹訂於 二〇二六年 六月 二十八日（星期日）<br/>
+          假 Lotuswood Organic Wellness Farm<br/>
+          舉行 結婚典禮<br/>
+          誠摯邀請　您與我們共享這份喜悅
+          <br/>
+          <span class="stamp">— 敬邀 —</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============== 當天流程 ============== -->
+    <section aria-labelledby="schedule-title" class="reveal">
+      <div class="eyebrow">Schedule</div>
+      <h2 id="schedule-title" class="section-title">當日流程</h2>
+      <p class="section-sub">下午的陽光 · 一杯雞尾酒 · 一場儀式 · 一頓晚宴<br/>願您慢慢前來，慢慢留下</p>
+
+      <div class="timeline">
+        <div class="tl-row">
+          <div class="time">3:00 – 4:00 pm</div>
+          <div class="icon" aria-hidden="true">
+            <!-- 雞尾酒杯 icon -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18l-9 10z"/><path d="M12 14v6"/><path d="M8 20h8"/></svg>
+          </div>
+          <div class="meta">
+            <div class="label">Cocktail Hour ・ 賓客入場</div>
+            <div class="desc">迎賓茶飲、雞尾酒、輕食點心</div>
+          </div>
+        </div>
+
+        <div class="tl-row">
+          <div class="time">4:00 pm</div>
+          <div class="icon" aria-hidden="true">
+            <!-- 戒指 icon -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><path d="M9 5l3 4 3-4"/></svg>
+          </div>
+          <div class="meta">
+            <div class="label">Ceremony ・ 結婚典禮</div>
+            <div class="desc">花園儀式正式開始，請於此前入座</div>
+          </div>
+        </div>
+
+        <div class="tl-row">
+          <div class="time">5:00 pm</div>
+          <div class="icon" aria-hidden="true">
+            <!-- 餐叉 icon -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8a3 3 0 003 3v7"/><path d="M7 3v6"/><path d="M11 3v6"/><path d="M17 3c-2 0-3 2-3 5s1 5 3 5v8"/></svg>
+          </div>
+          <div class="meta">
+            <div class="label">Dinner Reception ・ 晚宴</div>
+            <div class="desc">農場直送的有機饗宴、舉杯祝福</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== 場地 ============== -->
+    <section aria-labelledby="venue-title" class="reveal">
+      <div class="eyebrow">Venue</div>
+      <h2 id="venue-title" class="section-title">場地</h2>
+      <div class="stitch"></div>
+
+      <div class="venue">
+        <h3>Lotuswood Organic Wellness Farm</h3>
+        <address>
+          21 Finchville Turnpike<br/>
+          Middletown, NY 10940
+        </address>
+        <div class="actions">
+          <a class="btn primary" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/search/?api=1&query=Lotuswood+Organic+Wellness+Farm+21+Finchville+Turnpike+Middletown+NY+10940">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-7-7.6-7-13a7 7 0 1114 0c0 5.4-7 13-7 13z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            Google&nbsp;地圖
+          </a>
+          <a class="btn" id="addToCal" href="#" download="andy-lettie-wedding.ics">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg>
+            加入行事曆
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== RSVP ============== -->
+    <section id="rsvp" aria-labelledby="rsvp-title" class="reveal">
+      <div class="eyebrow">RSVP</div>
+      <h2 id="rsvp-title" class="section-title">您的回覆</h2>
+      <p class="section-sub">為了讓當天的花、餐點、座位都剛剛好<br/>請於 <strong>2026 年 5 月 31 日</strong> 前回覆我們</p>
+
+      <div class="rsvp" id="rsvp-card">
+        <div class="rsvp-success" role="status" aria-live="polite">
+          ♡ 收到您的回覆，感謝您！期待 6 月 28 日見面。
+        </div>
+        <div class="rsvp-error" role="alert" aria-live="assertive">
+          送出失敗，請稍後再試或直接 email 給我們。
+        </div>
+
+        <form id="rsvpForm" class="form-grid"
+              action="https://formspree.io/f/mgorbezz"
+              method="POST">
+
+          <div class="row-2">
+            <div>
+              <label for="fname">您的大名</label>
+              <input id="fname" name="full_name" type="text" required autocomplete="name" placeholder="王小美" />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" />
+            </div>
+          </div>
+
+          <div>
+            <label>是否能蒞臨</label>
+            <div class="choice" role="radiogroup" aria-label="是否出席">
+              <input id="att-yes" name="attending" type="radio" value="是，我會出席" required />
+              <label for="att-yes">出席　<span class="sub">Joyfully</span></label>
+              <input id="att-no"  name="attending" type="radio" value="抱歉，無法出席" />
+              <label for="att-no">無法出席　<span class="sub">Regretfully</span></label>
+            </div>
+          </div>
+
+          <div class="row-2 conditional" data-when-attending>
+            <div>
+              <label for="party">同行人數（含本人）</label>
+              <select id="party" name="party_size">
+                <option value="1">1 人</option>
+                <option value="2">2 人</option>
+                <option value="3">3 人</option>
+                <option value="4">4 人</option>
+                <option value="5+">5 人以上（請於留言備註）</option>
+              </select>
+            </div>
+            <div>
+              <label for="diet">飲食偏好 / 忌口</label>
+              <select id="diet" name="diet">
+                <option value="無特殊需求">無特殊需求</option>
+                <option value="素食">素食 Vegetarian</option>
+                <option value="純素">純素 Vegan</option>
+                <option value="無麩質">無麩質 Gluten-free</option>
+                <option value="海鮮過敏">海鮮過敏</option>
+                <option value="堅果過敏">堅果過敏</option>
+                <option value="其他（請於留言備註）">其他（請於留言備註）</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="msg">給新人的祝福留言</label>
+            <textarea id="msg" name="message" placeholder="想對 Andy & Lettie 說的話 ♡"></textarea>
+          </div>
+
+          <!-- Honeypot 防垃圾 -->
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"/>
+
+          <input type="hidden" name="_subject" value="🌸 婚禮 RSVP 來信 — Andy & Lettie" />
+
+          <div class="submit-row">
+            <button class="btn primary" type="submit" id="rsvpSubmit">送出回覆 ♡</button>
+          </div>
+
+          <div class="rsvp-note">
+            有任何問題，歡迎來信：<a href="mailto:andykang151@gmail.com">andykang151@gmail.com</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============== 照片牆 QR Code ============== -->
+    <section id="photos" aria-labelledby="photos-title" class="reveal">
+      <div class="eyebrow">Photo Wall</div>
+      <h2 id="photos-title" class="section-title">您的鏡頭 ・ 我們的回憶</h2>
+      <p class="section-sub">當天請用手機掃描右方 QR Code，把您拍到的照片<br/>上傳到我們的共享相簿，讓我們透過您的視角再看一次這場婚禮 ♡</p>
+
+      <div class="photos-card">
+        <div class="qr-wrap is-pending" aria-label="掃描以開啟共享相簿">
+          <i class="tr" aria-hidden="true"></i>
+          <i class="bl" aria-hidden="true"></i>
+          <div id="qrcode"></div>
+          <div class="qr-fallback">QR 載入失敗，請點右側「前往相簿上傳」按鈕。</div>
+        </div>
+
+        <div class="photos-meta">
+          <h3>📸 共享相簿 ・ Shared Album</h3>
+          <p>掃描左方（或下方）QR Code，或直接點按鈕，<br/>就能把當天拍到的照片、影片上傳到我們的共享相簿。<br/>不需要註冊，使用 Google 帳號即可。</p>
+          <a class="btn primary" id="photoLink" target="_blank" rel="noopener" href="#">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z"/><circle cx="12" cy="13" r="4"/></svg>
+            前往相簿上傳
+          </a>
+          <p class="qr-tip">— Thank you for being part of our day ♡ —</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="stitch" style="margin:0 auto 18px"></div>
+      Andy <span class="heart">♡</span> Lettie<br/>
+      <span style="font-family:var(--font-hand); letter-spacing:.04em; font-size:18px; color:var(--rose)">see you on June 28, 2026</span>
+    </footer>
+
+  </main>
+
+  <!-- QR Code 產生器（純前端 / 約 14KB / 離線可用） -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+
+  <script>
+    /* ===========================================================
+       共享相簿 URL — 替換為你的 Google Photos 共享相簿連結
+       =============================================================
+       怎麼建立：
+       1) 打開 Google Photos → 建立「共享相簿」（Shared album）
+       2) 開啟「允許他人協作 / 新增照片」
+       3) 點「分享」→ 取得 photos.app.goo.gl/XXXX 短連結
+       4) 把下面這行的 URL 換成你的連結即可（QR 與按鈕都會自動更新）
+       =========================================================== */
+    var PHOTO_ALBUM_URL = "https://photos.app.goo.gl/cGqKeWnDwgqjb3kz5";
+  </script>
+
+  <script>
+    /* ============ 飄落花瓣 ============ */
+    (function(){
+      var wrap = document.querySelector('.petals');
+      var colors = ['#e9b6ad','#f0c89f','#b9c9d9','#a9b89a','#c97a73'];
+      var n = window.matchMedia('(max-width: 640px)').matches ? 10 : 18;
+      for(var i=0;i<n;i++){
+        var s = document.createElement('span');
+        s.className = 'petal';
+        var size = 10 + Math.random()*16;
+        var c = colors[i % colors.length];
+        s.style.left = (Math.random()*100) + '%';
+        s.style.width = s.style.height = size + 'px';
+        s.style.animationDuration = (10 + Math.random()*14) + 's';
+        s.style.animationDelay = (-Math.random()*20) + 's';
+        s.style.opacity = (0.45 + Math.random()*0.4).toFixed(2);
+        s.style.background = 'radial-gradient(circle at 35% 30%, '+c+' 0%, '+c+' 55%, transparent 70%)';
+        s.style.borderRadius = '60% 40% 70% 30% / 50% 60% 40% 50%';
+        s.style.transform = 'rotate('+(Math.random()*360)+'deg)';
+        wrap.appendChild(s);
+      }
+    })();
+
+    /* ============ Reveal on scroll ============ */
+    (function(){
+      if(!('IntersectionObserver' in window)) {
+        document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});
+        return;
+      }
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target) }
+        });
+      }, {threshold: .12});
+      document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el) });
+    })();
+
+    /* ============ RSVP：依出席與否切換條件欄位 ============ */
+    (function(){
+      var form = document.getElementById('rsvpForm');
+      if(!form) return;
+      var conds = form.querySelectorAll('[data-when-attending]');
+      function syncCond(){
+        var v = form.querySelector('input[name="attending"]:checked');
+        var attending = v && v.value.indexOf('是') === 0;
+        conds.forEach(function(el){
+          el.style.display = attending ? '' : 'none';
+        });
+      }
+      form.querySelectorAll('input[name="attending"]').forEach(function(r){
+        r.addEventListener('change', syncCond);
+      });
+      syncCond();
+    })();
+
+    /* ============ RSVP：AJAX 送出（不離開頁面） ============ */
+    (function(){
+      var card = document.getElementById('rsvp-card');
+      var form = document.getElementById('rsvpForm');
+      var btn  = document.getElementById('rsvpSubmit');
+      if(!form) return;
+
+      form.addEventListener('submit', function(e){
+        // 若端點格式不正確，先提示使用者修正
+        if(!/formspree\.io\/f\/[a-z0-9]+$/i.test(form.action)){
+          // 給使用者一個友善提示
+          e.preventDefault();
+          card.classList.add('is-error');
+          card.querySelector('.rsvp-error').textContent =
+            '提示：此頁尚未連接到 RSVP 後台。請依 README/Cursor prompt 建立 Formspree 表單，並將 form action 換成您的 Form ID。';
+          return;
+        }
+
+        e.preventDefault();
+        btn.disabled = true;
+        btn.textContent = '送出中…';
+        card.classList.remove('is-error','is-success');
+
+        fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: {'Accept':'application/json'}
+        }).then(function(r){
+          if(r.ok){ card.classList.add('is-success'); }
+          else { throw new Error('bad status'); }
+        }).catch(function(){
+          card.classList.add('is-error');
+          btn.disabled = false;
+          btn.textContent = '再試一次 ♡';
+        });
+      });
+    })();
+
+    /* ============ 共享相簿 QR Code ============ */
+    (function(){
+      var box  = document.getElementById('qrcode');
+      var wrap = document.querySelector('.qr-wrap');
+      var link = document.getElementById('photoLink');
+      if(!box || !link) return;
+
+      // 把連結指到相簿（即使 QR 渲染失敗，按鈕仍能用）
+      link.href = PHOTO_ALBUM_URL;
+
+      // 若還沒設定相簿連結，給友善提示，QR 仍然產生（指向 placeholder）
+      if(PHOTO_ALBUM_URL.indexOf('REPLACE_WITH_YOUR_ALBUM') !== -1){
+        var fb = wrap.querySelector('.qr-fallback');
+        if(fb){
+          fb.style.display = 'block';
+          fb.innerHTML = '提示：尚未設定共享相簿連結。<br/>請在 <code>index.html</code> 把 <code>PHOTO_ALBUM_URL</code> 換成你的 Google Photos 共享相簿連結。';
+        }
+      }
+
+      try{
+        if(typeof qrcode !== 'function'){ throw new Error('QR lib not loaded'); }
+        // typeNumber 0 = 自動偵測；糾錯等級 M（中度，掃描穩定）
+        var qr = qrcode(0, 'M');
+        qr.addData(PHOTO_ALBUM_URL);
+        qr.make();
+        // 用 SVG 輸出，列印與縮放都不糊
+        var svg = qr.createSvgTag({
+          margin: 0,
+          scalable: true
+        });
+        box.innerHTML = svg;
+        // 讓 SVG 自適應容器
+        var s = box.querySelector('svg');
+        if(s){
+          s.removeAttribute('width');
+          s.removeAttribute('height');
+          s.setAttribute('preserveAspectRatio','xMidYMid meet');
+          s.style.width = '100%';
+          s.style.height = '100%';
+          // 把 QR 換成主題色（深褐而非純黑）
+          s.querySelectorAll('rect, path').forEach(function(el){
+            if(el.getAttribute('fill') === '#000000' || el.getAttribute('fill') === 'black' || el.getAttribute('style')?.includes('#000')){
+              el.setAttribute('fill', '#3a322c');
+            }
+          });
+        }
+        wrap.classList.remove('is-pending');
+      }catch(e){
+        // CDN 載入失敗：退回外部 QR 服務作為備援
+        var fallbackImg = new Image();
+        fallbackImg.alt = '共享相簿 QR Code';
+        fallbackImg.src = 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=0&data=' + encodeURIComponent(PHOTO_ALBUM_URL);
+        fallbackImg.onload = function(){ wrap.classList.remove('is-pending') };
+        box.innerHTML = '';
+        box.appendChild(fallbackImg);
+      }
+    })();
+
+    /* ============ 加入行事曆（產生 .ics） ============ */
+    (function(){
+      var btn = document.getElementById('addToCal');
+      if(!btn) return;
+
+      // 婚禮時間：2026-06-28 美東 EDT (UTC-4)
+      // Cocktail 15:00 EDT  -> 19:00 UTC
+      // Reception ends ~22:00 EDT -> 02:00 UTC (+1)
+      var ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Andy & Lettie//Wedding//EN',
+        'CALSCALE:GREGORIAN',
+        'METHOD:PUBLISH',
+        'BEGIN:VEVENT',
+        'UID:andy-lettie-wedding-20260628@invitation',
+        'DTSTAMP:20260101T000000Z',
+        'DTSTART:20260628T190000Z',  // 15:00 EDT
+        'DTEND:20260629T030000Z',    // 23:00 EDT
+        'SUMMARY:Andy & Lettie 婚禮',
+        'LOCATION:Lotuswood Organic Wellness Farm\\, 21 Finchville Turnpike\\, Middletown\\, NY 10940',
+        'DESCRIPTION:Cocktail 3-4pm \\, Ceremony 4pm \\, Dinner 5pm. Andy Kang & Lettie Tan 誠摯邀請您',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      var blob = new Blob([ics], {type:'text/calendar;charset=utf-8'});
+      btn.href = URL.createObjectURL(blob);
+    })();
+  </script>
+</body>
+</html>
